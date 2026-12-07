@@ -67,7 +67,7 @@ Adaptabilidad · Resolución de conflictos · Comunicación · Perseverancia · 
 ## Contacto
 
 - Email: **shozescuderos@gmail.com**
-- GitHub: [github.com/TU_USUARIO](https://github.com/TU_USUARIO)
+- GitHub: [github.com/SaraHozz](https://github.com/SaraHozz)
 
 ---
 
