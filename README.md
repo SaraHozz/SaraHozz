@@ -14,8 +14,6 @@
 
 Estoy finalizando el grado de Ingeniería Informática. Desde pequeña he sentido interés por la informática y ahora busco oportunidades en las que aplicar mis conocimientos, participar en proyectos y continuar desarrollándome profesionalmente.
 
-Me interesan especialmente la computación, los algoritmos y el desarrollo de software.
-
 ## Formación
 
 - **Grado en Ingeniería Informática** — Escuela Superior de Informática, Universidad de Castilla-La Mancha (Ciudad Real, España).
