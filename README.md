@@ -1,10 +1,8 @@
 <div align="center">
 
-# ¡Hola! Soy Sara de la Hoz 👋
+# ¡Hola! Soy Sara de la Hoz 
 
 ### Computer Science · Ingeniería Informática
-
-[![GitHub](https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github)](https://github.com/TU_USUARIO)
 
 </div>
 
